@@ -106,3 +106,13 @@ const zones = {
   Ruashi: 6,
   "Autre quartier": null,
 };
+
+// Renseigner les liens publics confirmés pour afficher leurs icônes.
+const coordonnees = {
+  instagram: "",
+  tiktok: "",
+  facebook: "",
+  email: "",
+  adresse: "",
+  studio: "https://github.com/binairecraft",
+};
